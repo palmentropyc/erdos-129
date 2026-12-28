@@ -1,0 +1,3 @@
+Lemma 3, r = 2: crossing cliques with N up to 400, largest (s+t)/sqrt(N) = 1.80
+Lemma 5: {'full': 4, 'large': 18, 'Q outside I': 3}
+OK check_two_colours  3.1 s

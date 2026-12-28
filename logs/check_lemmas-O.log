@@ -1,0 +1,5 @@
+colourings: {'random': 60, 'biased': 60, 'cliques sharing vertices': 60, 'blocks': 60, 'product': 60, 'cyclic blocks': 20, 'grid': 4, 'affine plane': 6}
+runs of Lemma 4: 1320  skipped (too many maximum cliques): 0
+steps A: 467  steps B: 3587  smallest (bad fraction)*r(r-1) in a step A: 1.33  largest sum|D_i|/S: 1.50
+Lemma 1 tested with exact alpha_i, no alpha_i = N: 202
+OK check_lemmas  1.1 s
